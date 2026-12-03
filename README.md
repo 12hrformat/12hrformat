@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=38&pause=1600&color=%23FFD400&center=true&vCenter=true&width=620&height=80&lines=Hi,+I'm+Dragon" width="100%" alt="dragon@copper~ $ whoami" />
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=38&pause=1600&color=%23FFD400&center=true&vCenter=true&width=620&height=80&lines=dragon@copper~+$+whoami" width="100%" alt="dragon@copper~ $ whoami" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=22&pause=1600&color=%23E6B800&center=true&vCenter=true&width=560&height=60&lines=Privacy,+is+the+default" width="100%" alt="biggest wannabe" />
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=22&pause=1600&color=%23E6B800&center=true&vCenter=true&width=560&height=60&lines=biggest+wannabe" width="100%" alt="biggest wannabe" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=15&pause=1600&color=%23FFD400&center=true&vCenter=true&width=320&height=40&lines=%24+whoami" width="100%" alt="and an idiot too" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=15&pause=1600&color=%23FFD400&center=true&vCenter=true&width=320&height=40&lines=and+an+idiot+too" width="100%" alt="and an idiot too" />
 
 </div>
 
