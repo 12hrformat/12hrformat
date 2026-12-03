@@ -132,15 +132,20 @@ It's a Linux distribution built from source, started on the 21st of September, b
 
 What's being built:
 
-- A first boot that ends in a shell prompt; desktops are opt-in.
-- Persistence design, via a labelled COPPER volume.
+- A first boot that has shell and desktop
+- independant distro
+- Persistence
+- the next best thing
 - The `ingot` package manager.
 
 ```
 sudo bash iso/build.sh
 ```
 
+##### CHECK IT OUTTTTTTT (or just star it please)
+
 <a href="https://github.com/12hrformat/copperlinux">Source</a>
+<a href="https://instagram.com/copperlinux">Copper linux on instagram</a>
 
 ---
 
@@ -176,4 +181,4 @@ Short version: the non-code things I enjoy when I'm not elbow-deep in code or a 
 
 </div>
 
-<p align="center">Dragon · <a href="https://github.com/12hrformat">GitHub</a></p>
+<p align="center">Dragon · <a href "https://instagram.com/12hrformat">My instagram</a></p>
