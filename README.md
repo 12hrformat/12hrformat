@@ -57,7 +57,7 @@ Small projects (please star :) )
 <tr>
 <td>
 <b>Copper Linux</b><br />
-A Linux distribution built from source for daily driving — small, curated package set, shell-first session so you learn Linux without being pushed into a desktop.<br />
+A Linux distribution built from source for daily driving — More info below or in the repo itself<br />
 <br />
 <a href="https://github.com/12hrformat/copperlinux">Source</a>
 </td>
@@ -145,6 +145,7 @@ sudo bash iso/build.sh
 ##### CHECK IT OUTTTTTTT (or just star it please)
 
 <a href="https://github.com/12hrformat/copperlinux">Source</a>
+<br>
 <a href="https://instagram.com/copperlinux">Copper linux on instagram</a>
 
 ---
