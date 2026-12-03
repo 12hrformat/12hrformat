@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=38&pause=1600&color=%23FFD400&center=true&vCenter=true&width=620&height=80&lines=Hi,+I'm+Dragon" width="100%" alt="Hi, I'm Dragon" />
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=38&pause=1600&color=%23FFD400&center=true&vCenter=true&width=620&height=80&lines=Hi,+I'm+Dragon" width="100%" alt="dragon@copper~ $ whoami" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=22&pause=1600&color=%23E6B800&center=true&vCenter=true&width=560&height=60&lines=Privacy,+is+the+default" width="100%" alt="Privacy is the default" />
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=22&pause=1600&color=%23E6B800&center=true&vCenter=true&width=560&height=60&lines=Privacy,+is+the+default" width="100%" alt="biggest wannabe" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=15&pause=1600&color=%23FFD400&center=true&vCenter=true&width=320&height=40&lines=%24+whoami" width="100%" alt="Terminal: whoami" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=15&pause=1600&color=%23FFD400&center=true&vCenter=true&width=320&height=40&lines=%24+whoami" width="100%" alt="and an idiot too" />
 
 </div>
 
@@ -16,17 +16,17 @@
 
 ## About
 
-I'm Dragon, a student developer. I learn by building — and I'll keep learning that way for a while.
+I'm Dragon, a student developer. I learn by building (I hate reading theries)
 
-Most of what I make starts as a problem I actually had: a Linux setup that wasn't right, a security workflow that had too many tools and not enough sense, an idea I couldn't stop thinking about.
+Most of what I make starts as a problem I actually had
 
-I'm not building a startup. I'm not building a product. I'm a student with a laptop, too much curiosity, and a stubborn streak.
+Ummm my dream is to really build my own startup: Dragoneye but ehh no funds
 
 When I write code, I reach for **Python, C, Bash, and HTML** — enough to get close to the metal without a framework in the way.
 
-My default setting is simple: **privacy should be the default**.
+I live in the terminal
 
-When I'm not in a terminal, it's probably sketching, watching anime, playing games, or down a rabbit hole in some piece of tech I didn't know I needed.
+"em actually I use Copper linux"
 
 ```ts
 const Dragon = {
@@ -43,7 +43,7 @@ const Dragon = {
     "Gaming"
   ],
   languages: ["Python", "C", "Bash", "HTML"],
-  philosophy: "Privacy should be the default"
+  philosophy: "time never waits for anyone"
 };
 ```
 
@@ -51,7 +51,7 @@ const Dragon = {
 
 ## Projects
 
-Small projects, real code, no audience required.
+Small projects (please star :) )
 
 <table>
 <tr>
