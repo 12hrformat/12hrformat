@@ -16,7 +16,7 @@
 
 ## About
 
-I'm Dragon, a student developer. I learn by building (I hate reading theries)
+I'm Dragon, a student developer. I learn by building (I hate reading theories)
 
 Most of what I make starts as a problem I actually had
 
