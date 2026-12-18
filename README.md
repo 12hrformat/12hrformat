@@ -20,13 +20,9 @@ I'm Dragon, a student developer. I learn by building (I hate reading theories)
 
 Most of what I make starts as a problem I actually had
 
-Ummm my dream is to really build my own startup: Dragoneye but ehh no funds
-
 When I write code, I reach for **Python, C, Bash, and HTML** — enough to get close to the metal without a framework in the way.
 
-I live in the terminal
-
-"em actually I use Copper linux"
+I use my own OS
 
 ```ts
 const Dragon = {
